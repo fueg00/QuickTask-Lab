@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickTask Lab — Professional 24-Hour Digital Task Services</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- FontAwesome for professional icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#f0f7ff',
+              100: '#e0effe',
+              200: '#bae0fd',
+              300: '#7cc8fc',
+              400: '#38acf8',
+              500: '#0e91eb',
+              600: '#0273ca',
+              700: '#035ca3',
+              800: '#074f87',
+              900: '#0c4270',
+              DEFAULT: '#0e91eb'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+  <!-- Header & Navigation -->
+  <header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16 sm:h-20">
+        <div class="flex items-center space-x-3">
+          <div class="bg-brand text-white p-2.5 rounded-xl shadow-md shadow-brand/20">
+            <i class="fa-solid fa-bolt-lightning text-xl"></i>
+          </div>
+          <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-gray-900">
+            QuickTask<span class="text-brand">Lab</span>
+          </span>
+        </div>
+        <nav class="hidden md:flex space-x-8 items-center text-sm font-semibold text-gray-600">
+          <a href="#services" class="hover:text-brand transition duration-150">Services</a>
+          <a href="#how-it-works" class="hover:text-brand transition duration-150">How It Works</a>
+          <a href="#pricing" class="hover:text-brand transition duration-150">Pricing</a>
+          <a href="#submit" class="bg-brand text-white px-5 py-2.5 rounded-lg hover:bg-brand-600 transition duration-150 shadow-md shadow-brand/10">Submit a Task</a>
+        </nav>
+        <div class="md:hidden">
+          <a href="#submit" class="bg-brand text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-brand-600 transition shadow-md">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-white py-16 sm:py-24 lg:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+        <!-- Text Column -->
+        <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left">
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-brand-50 text-brand-700 mb-6">
+            <span class="flex h-2 w-2 rounded-full bg-brand-500 mr-2 animate-pulse"></span>
+            Supercharge Your Productivity — Delivered in 24h
+          </span>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-gray-900 tracking-tight leading-none mb-6">
+            Drown in Growth,<br>
+            <span class="text-brand">Not Admin Work.</span>
+          </h1>
+          <p class="text-lg sm:text-xl text-gray-500 font-normal leading-relaxed mb-10 max-w-xl sm:mx-auto lg:mx-0">
+            Get your data entry, market research, content formatting, spreadsheet cleanup, and document prep completed in 24 hours. Done-for-you digital services starting at just $15.
+          </p>
+          <div class="flex flex-col sm:flex-row sm:justify-center lg:justify-start gap-4">
+            <a href="#submit" class="w-full sm:w-auto text-center px-8 py-4 border border-transparent text-base font-bold rounded-xl text-white bg-brand hover:bg-brand-600 transition duration-150 shadow-lg shadow-brand/20">
+              Submit Your First Task
+            </a>
+            <a href="#pricing" class="w-full sm:w-auto text-center px-8 py-4 border border-gray-200 text-base font-bold rounded-xl text-gray-700 bg-white hover:bg-gray-50 transition duration-150 shadow-sm">
+              View Pricing Bundles
+            </a>
+          </div>
+          <!-- Small trust signals -->
+          <div class="mt-10 pt-8 border-t border-gray-100 flex justify-between sm:justify-center lg:justify-start gap-8 text-gray-400 text-xs sm:text-sm">
+            <div>
+              <i class="fa-solid fa-circle-check text-brand mr-2"></i> 24-Hour Delivery
+            </div>
+            <div>
+              <i class="fa-solid fa-circle-check text-brand mr-2"></i> 100% Accuracy
+            </div>
+            <div>
+              <i class="fa-solid fa-circle-check text-brand mr-2"></i> US-Based Support
+            </div>
+          </div>
+        </div>
+        <!-- Graphic Column -->
+        <div class="mt-16 sm:mt-24 lg:mt-0 lg:col-span-6">
+          <div class="relative mx-auto w-full max-w-lg lg:max-w-none">
+            <div class="absolute inset-0 bg-gradient-to-tr from-brand-200 to-brand-50 rounded-3xl transform rotate-2"></div>
+            <div class="relative bg-white border border-gray-100 rounded-3xl p-6 sm:p-10 shadow-2xl">
+              <!-- Visual of Completed Tasks Board -->
+              <h3 class="text-lg font-bold text-gray-900 mb-6 flex items-center">
+                <i class="fa-solid fa-list-check text-brand mr-3"></i> QuickTask Lab Activity
+              </h3>
+              <div class="space-y-4">
+                <div class="flex items-center justify-between p-3.5 bg-gray-50 rounded-2xl border border-gray-100">
+                  <div class="flex items-center space-x-3">
+                    <div class="bg-emerald-100 text-emerald-700 p-2 rounded-xl">
+                      <i class="fa-solid fa-file-excel text-sm"></i>
+                    </div>
+                    <div>
+                      <h4 class="text-xs sm:text-sm font-bold text-gray-900 leading-tight">Spreadsheet Cleaned</h4>
+                      <p class="text-[10px] sm:text-xs text-gray-400">142 duplicates removed</p>
+                    </div>
+                  </div>
+                  <span class="text-[10px] sm:text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Completed</span>
+                </div>
+                <div class="flex items-center justify-between p-3.5 bg-gray-50 rounded-2xl border border-gray-100">
+                  <div class="flex items-center space-x-3">
+                    <div class="bg-blue-100 text-brand-700 p-2 rounded-xl">
+                      <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                    </div>
+                    <div>
+                      <h4 class="text-xs sm:text-sm font-bold text-gray-900 leading-tight">Lead Research List</h4>
+                      <p class="text-[10px] sm:text-xs text-gray-400">50 target prospects extracted</p>
+                    </div>
+                  </div>
+                  <span class="text-[10px] sm:text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full">Completed</span>
+                </div>
+                <div class="flex items-center justify-between p-3.5 bg-gray-50 rounded-2xl border border-gray-100">
+                  <div class="flex items-center space-x-3">
+                    <div class="bg-amber-100 text-amber-700 p-2 rounded-xl">
+                      <i class="fa-solid fa-file-word text-sm"></i>
+                    </div>
+                    <div>
+                      <h4 class="text-xs sm:text-sm font-bold text-gray-900 leading-tight">Document Prep</h4>
+                      <p class="text-[10px] sm:text-xs text-gray-400">PDF formatted into editable Word doc</p>
+                    </div>
+                  </div>
+                  <span class="text-[10px] sm:text-xs font-semibold text-brand-600 bg-brand-50 px-2.5 py-1 rounded-full">In Progress</span>
+                </div>
+              </div>
+              <div class="mt-8 pt-6 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+                <span>Average completion time: <strong class="text-gray-900">4.2 hours</strong></span>
+                <span class="flex items-center"><span class="h-2 w-2 rounded-full bg-emerald-500 mr-1.5"></span> 28 Active Operators</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="bg-gray-100 py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-24">
+        <h2 class="text-base font-bold text-brand tracking-widest uppercase mb-3">Simple Workflow</h2>
+        <h3 class="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight leading-none">
+          How It Works
+        </h3>
+        <p class="text-base sm:text-lg text-gray-500 mt-4 leading-relaxed">
+          From submission to delivery in three seamless steps. No payroll, no training, no headaches.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 relative">
+        <!-- Step 1 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="bg-brand-50 text-brand rounded-2xl w-14 h-14 flex items-center justify-center font-extrabold text-2xl mb-6">
+              1
+            </div>
+            <h4 class="text-xl font-bold text-gray-900 mb-3">Submit Your Task</h4>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Describe the task in our simple submission form below. Upload any Excel, Word, PDF, or image files we need to use.
+            </p>
+          </div>
+          <div class="mt-6 pt-6 border-t border-gray-50 text-brand text-xs font-semibold">
+            Takes less than 2 minutes <i class="fa-solid fa-arrow-right ml-1"></i>
+          </div>
+        </div>
+        <!-- Step 2 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="bg-brand-50 text-brand rounded-2xl w-14 h-14 flex items-center justify-center font-extrabold text-2xl mb-6">
+              2
+            </div>
+            <h4 class="text-xl font-bold text-gray-900 mb-3">We Do It in 24 Hours</h4>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Our professional digital operators begin work immediately, applying precise procedures to ensure flawless accuracy.
+            </p>
+          </div>
+          <div class="mt-6 pt-6 border-t border-gray-50 text-brand text-xs font-semibold">
+            Live tracking available <i class="fa-solid fa-arrow-right ml-1"></i>
+          </div>
+        </div>
+        <!-- Step 3 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-200/50 shadow-sm flex flex-col justify-between">
+          <div>
+            <div class="bg-brand-50 text-brand rounded-2xl w-14 h-14 flex items-center justify-center font-extrabold text-2xl mb-6">
+              3
+            </div>
+            <h4 class="text-xl font-bold text-gray-900 mb-3">You Get Perfect Results</h4>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Receive your polished spreadsheet, data sheet, or report within 24 hours. Pay securely per task or using your pre-paid bundle.
+            </p>
+          </div>
+          <div class="mt-6 pt-6 border-t border-gray-50 text-brand text-xs font-semibold">
+            Delivered straight to inbox <i class="fa-solid fa-arrow-right ml-1"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="bg-white py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-24">
+        <h2 class="text-base font-bold text-brand tracking-widest uppercase mb-3">Our Expertise</h2>
+        <h3 class="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight leading-none">
+          What We Do
+        </h3>
+        <p class="text-base sm:text-lg text-gray-500 mt-4 leading-relaxed">
+          We handle standard repeatable tasks with maximum speed and perfection, liberating you to focus on your core business.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        <!-- Service 1 -->
+        <div class="bg-white hover:bg-brand-50 group border border-gray-200/60 rounded-2xl p-6 transition duration-200 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="bg-brand-50 text-brand group-hover:bg-brand group-hover:text-white rounded-xl w-12 h-12 flex items-center justify-center text-lg mb-6 transition duration-200">
+              <i class="fa-solid fa-keyboard"></i>
+            </div>
+            <h4 class="text-md font-bold text-gray-900 group-hover:text-brand-900 mb-2">Data Entry</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">
+              Accurate copying and pasting, lead list consolidation, contact details enrichment, and database formatting.
+            </p>
+          </div>
+        </div>
+        <!-- Service 2 -->
+        <div class="bg-white hover:bg-brand-50 group border border-gray-200/60 rounded-2xl p-6 transition duration-200 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="bg-brand-50 text-brand group-hover:bg-brand group-hover:text-white rounded-xl w-12 h-12 flex items-center justify-center text-lg mb-6 transition duration-200">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <h4 class="text-md font-bold text-gray-900 group-hover:text-brand-900 mb-2">Web Research</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">
+              Competitor research, lead prospecting, public record lookups, real estate data compilation, and contact extraction.
+            </p>
+          </div>
+        </div>
+        <!-- Service 3 -->
+        <div class="bg-white hover:bg-brand-50 group border border-gray-200/60 rounded-2xl p-6 transition duration-200 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="bg-brand-50 text-brand group-hover:bg-brand group-hover:text-white rounded-xl w-12 h-12 flex items-center justify-center text-lg mb-6 transition duration-200">
+              <i class="fa-solid fa-pen-nib"></i>
+            </div>
+            <h4 class="text-md font-bold text-gray-900 group-hover:text-brand-900 mb-2">Content Formatting</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">
+              Blog template population, product listing details, formatting documents into standard branding templates.
+            </p>
+          </div>
+        </div>
+        <!-- Service 4 -->
+        <div class="bg-white hover:bg-brand-50 group border border-gray-200/60 rounded-2xl p-6 transition duration-200 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="bg-brand-50 text-brand group-hover:bg-brand group-hover:text-white rounded-xl w-12 h-12 flex items-center justify-center text-lg mb-6 transition duration-200">
+              <i class="fa-solid fa-file-csv"></i>
+            </div>
+            <h4 class="text-md font-bold text-gray-900 group-hover:text-brand-900 mb-2">Spreadsheet Cleanup</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">
+              Excel/Google Sheets formatting, duplicates removal, splitting first/last names, converting CSVs, and formula creation.
+            </p>
+          </div>
+        </div>
+        <!-- Service 5 -->
+        <div class="bg-white hover:bg-brand-50 group border border-gray-200/60 rounded-2xl p-6 transition duration-200 flex flex-col justify-between shadow-sm">
+          <div>
+            <div class="bg-brand-50 text-brand group-hover:bg-brand group-hover:text-white rounded-xl w-12 h-12 flex items-center justify-center text-lg mb-6 transition duration-200">
+              <i class="fa-solid fa-file-lines"></i>
+            </div>
+            <h4 class="text-md font-bold text-gray-900 group-hover:text-brand-900 mb-2">Document Prep</h4>
+            <p class="text-gray-500 text-xs leading-relaxed">
+              Converting PDFs to editable Word templates, document copy editing, PDF assembly, and formatting meeting minutes.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="bg-gray-100 py-20 sm:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-24">
+        <h2 class="text-base font-bold text-brand tracking-widest uppercase mb-3">Fair & Clear</h2>
+        <h3 class="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight leading-none">
+          Simple Pricing Plans
+        </h3>
+        <p class="text-base sm:text-lg text-gray-500 mt-4 leading-relaxed">
+          Select the perfect plan for your workload. Pre-paid bundles deliver tremendous savings without any recurring commitments.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <!-- Single Task -->
+        <div class="bg-white border border-gray-200 rounded-3xl p-8 flex flex-col justify-between shadow-sm relative overflow-hidden">
+          <div>
+            <h4 class="text-lg font-bold text-gray-900 mb-1">Single Task</h4>
+            <p class="text-gray-400 text-xs mb-6">Best for quick support</p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-black text-gray-900">$15</span>
+              <span class="text-gray-400 text-xs ml-2">/ task</span>
+            </div>
+            <ul class="space-y-3.5 text-sm text-gray-600 mb-8 border-t border-gray-100 pt-6">
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> 1 standard task</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> 24h standard delivery</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> 1 revision loop</li>
+            </ul>
+          </div>
+          <button onclick="handlePurchase('single-task')" class="w-full text-center py-3 px-4 border border-brand text-brand hover:bg-brand hover:text-white transition duration-150 font-bold rounded-xl text-sm">
+            Buy Single Task
+          </button>
+        </div>
+
+        <!-- 10-Task Bundle -->
+        <div class="bg-white border border-gray-200 rounded-3xl p-8 flex flex-col justify-between shadow-sm relative overflow-hidden">
+          <div class="absolute top-0 right-0 bg-brand text-white text-[10px] uppercase font-bold py-1 px-4 rounded-bl-xl tracking-wider">
+            Popular
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-gray-900 mb-1">10-Task Bundle</h4>
+            <p class="text-gray-400 text-xs mb-6">Massive administrative savings</p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-black text-gray-900">$40</span>
+              <span class="text-gray-400 text-xs ml-2">/ bundle</span>
+            </div>
+            <ul class="space-y-3.5 text-sm text-gray-600 mb-8 border-t border-gray-100 pt-6">
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> 10 standard tasks</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> $4 per task average</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> 24h priority queue</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> Non-refundable</li>
+            </ul>
+          </div>
+          <button onclick="handlePurchase('10-task-bundle')" class="w-full text-center py-3 px-4 bg-brand hover:bg-brand-600 text-white transition duration-150 font-bold rounded-xl text-sm shadow-md shadow-brand/10">
+            Buy 10-Task Bundle
+          </button>
+        </div>
+
+        <!-- 25-Task Bundle -->
+        <div class="bg-white border-2 border-brand rounded-3xl p-8 flex flex-col justify-between shadow-lg relative overflow-hidden">
+          <div class="absolute top-0 right-0 bg-emerald-500 text-white text-[10px] uppercase font-bold py-1 px-4 rounded-bl-xl tracking-wider">
+            Best Value
+          </div>
+          <div>
+            <h4 class="text-lg font-bold text-gray-900 mb-1">25-Task Bundle</h4>
+            <p class="text-gray-400 text-xs mb-6">Perfect for solopreneurs</p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-black text-gray-900">$90</span>
+              <span class="text-gray-400 text-xs ml-2">/ bundle</span>
+            </div>
+            <ul class="space-y-3.5 text-sm text-gray-600 mb-8 border-t border-gray-100 pt-6">
+              <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2.5"></i> 25 standard tasks</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2.5"></i> $3.60 per task average</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2.5"></i> Instant processing</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-emerald-500 mr-2.5"></i> Non-refundable</li>
+            </ul>
+          </div>
+          <button onclick="handlePurchase('25-task-bundle')" class="w-full text-center py-3 px-4 bg-brand hover:bg-brand-600 text-white transition duration-150 font-bold rounded-xl text-sm shadow-md shadow-brand/10">
+            Buy 25-Task Bundle
+          </button>
+        </div>
+
+        <!-- Monthly Retainer -->
+        <div class="bg-white border border-gray-200 rounded-3xl p-8 flex flex-col justify-between shadow-sm relative overflow-hidden">
+          <div>
+            <h4 class="text-lg font-bold text-gray-900 mb-1">Monthly Retainer</h4>
+            <p class="text-gray-400 text-xs mb-6">Dedicated admin support</p>
+            <div class="flex items-baseline mb-6">
+              <span class="text-4xl font-black text-gray-900">$200</span>
+              <span class="text-gray-400 text-xs ml-2">/ month</span>
+            </div>
+            <ul class="space-y-3.5 text-sm text-gray-600 mb-8 border-t border-gray-100 pt-6">
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> Priority task access</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> Dedicated primary operator</li>
+              <li class="flex items-center"><i class="fa-solid fa-check text-brand mr-2.5"></i> Discounted extra task rates</li>
+            </ul>
+          </div>
+          <button onclick="handlePurchase('monthly-retainer')" class="w-full text-center py-3 px-4 border border-brand text-brand hover:bg-brand hover:text-white transition duration-150 font-bold rounded-xl text-sm">
+            Buy Retainer Starter
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Submit Task Section -->
+  <section id="submit" class="bg-white py-20 sm:py-28">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+        <h2 class="text-base font-bold text-brand tracking-widest uppercase mb-3">No Upfront Cost To Submit</h2>
+        <h3 class="text-3xl sm:text-4xl font-black text-gray-900 tracking-tight leading-none">
+          Submit Your Task
+        </h3>
+        <p class="text-base text-gray-500 mt-4 leading-relaxed">
+          Describe what you need done. You can submit files for reference. Our team will review and confirm the delivery timeline immediately!
+        </p>
+      </div>
+
+      <div class="bg-white border border-gray-200 rounded-3xl p-6 sm:p-10 shadow-xl">
+        <form id="taskForm" enctype="multipart/form-data" class="space-y-6">
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div>
+              <label for="name" class="block text-sm font-bold text-gray-700 mb-2">Your Name</label>
+              <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent text-sm">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-bold text-gray-700 mb-2">Your Email</label>
+              <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent text-sm">
+            </div>
+          </div>
+
+          <div>
+            <label for="serviceType" class="block text-sm font-bold text-gray-700 mb-2">Service Category</label>
+            <select id="serviceType" name="serviceType" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent text-sm bg-white">
+              <option value="Data Entry">Data Entry & Consolidating</option>
+              <option value="Web Research">Web & Market Research</option>
+              <option value="Content Formatting">Content Formatting & Loading</option>
+              <option value="Spreadsheet Cleanup">Spreadsheet Cleanup & Formatting</option>
+              <option value="Document Prep">Document Prep & Copy Editing</option>
+              <option value="Other">Other Custom Task</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="taskDetails" class="block text-sm font-bold text-gray-700 mb-2">Task Details & Instructions</label>
+            <textarea id="taskDetails" name="taskDetails" rows="5" required placeholder="Please provide specific, clear instructions on what you need us to complete..." class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent text-sm"></textarea>
+          </div>
+
+          <div>
+            <label class="block text-sm font-bold text-gray-700 mb-2">Upload Reference Files (Optional, Max 10MB)</label>
+            <div class="border-2 border-dashed border-gray-200 rounded-2xl px-6 py-8 text-center hover:border-brand transition duration-150 cursor-pointer relative" onclick="document.getElementById('taskFile').click()">
+              <input type="file" id="taskFile" name="taskFile" class="hidden" onchange="updateFileName(this)">
+              <div class="space-y-2">
+                <i class="fa-solid fa-cloud-arrow-up text-3xl text-gray-400"></i>
+                <div class="text-sm font-semibold text-gray-700" id="filePlaceholder">Click to select a file, or drag & drop</div>
+                <div class="text-xs text-gray-400">Excel, CSV, Word, PDF, Zip, or Image</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4">
+            <button type="submit" id="submitBtn" class="w-full py-4 px-6 bg-brand hover:bg-brand-600 text-white font-bold rounded-xl transition duration-150 shadow-lg shadow-brand/20 flex items-center justify-center space-x-2">
+              <span>Submit Task and Start Review</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Success Modal/State -->
+        <div id="successState" class="hidden text-center py-12 px-6">
+          <div class="inline-flex items-center justify-center bg-emerald-100 text-emerald-600 rounded-full w-16 h-16 mb-6">
+            <i class="fa-solid fa-circle-check text-3xl"></i>
+          </div>
+          <h4 class="text-2xl font-extrabold text-gray-900 mb-4" id="successTitle">Task Submitted Successfully!</h4>
+          <p class="text-gray-500 max-w-md mx-auto mb-8" id="successMsg">
+            Your task has been queued for review. An operator will confirm the specifications and deliver completed work in 24 hours.
+          </p>
+          <button onclick="resetForm()" class="bg-gray-100 text-gray-700 font-bold px-6 py-3 rounded-xl hover:bg-gray-200 transition">
+            Submit Another Task
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="md:flex md:justify-between md:items-center border-b border-gray-800 pb-12 mb-12">
+        <div class="flex items-center space-x-3 mb-6 md:mb-0">
+          <div class="bg-brand text-white p-2 rounded-lg">
+            <i class="fa-solid fa-bolt-lightning text-lg"></i>
+          </div>
+          <span class="text-xl font-bold tracking-tight text-white">
+            QuickTask<span class="text-brand">Lab</span>
+          </span>
+        </div>
+        <div class="flex space-x-8 text-sm">
+          <a href="#services" class="hover:text-white transition">Services</a>
+          <a href="#how-it-works" class="hover:text-white transition">How It Works</a>
+          <a href="#pricing" class="hover:text-white transition">Pricing</a>
+        </div>
+      </div>
+      <div class="flex flex-col-reverse md:flex-row md:justify-between text-xs text-gray-500">
+        <p>&copy; 2026 QuickTask Lab. All rights reserved.</p>
+        <div class="flex space-x-6 mb-6 md:mb-0">
+          <span>US-based administrative service</span>
+          <a href="mailto:support@quicktasklab.com" class="hover:text-white transition">support@quicktasklab.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal for purchasing message -->
+  <div id="purchaseModal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm hidden" onclick="closePurchaseModal()">
+    <div class="bg-white rounded-3xl p-8 max-w-md w-full mx-4 shadow-2xl relative" onclick="event.stopPropagation()">
+      <button onclick="closePurchaseModal()" class="absolute top-4 right-4 text-gray-400 hover:text-gray-600">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+      <div class="text-center">
+        <div class="inline-flex items-center justify-center bg-brand-50 text-brand rounded-full w-14 h-14 mb-5">
+          <i class="fa-solid fa-credit-card text-2xl"></i>
+        </div>
+        <h4 class="text-xl font-black text-gray-900 mb-3" id="modalTitle">Purchase Stripe Payment Links</h4>
+        <p class="text-gray-500 text-sm leading-relaxed mb-6" id="modalText">
+          We are currently initializing our direct card payment links. You can submit your task *for free* via our submission form below right now, and pay securely once your task is successfully reviewed or completed!
+        </p>
+        <div class="flex space-x-4">
+          <button onclick="closePurchaseModal()" class="w-full py-3 bg-gray-100 hover:bg-gray-200 text-gray-700 font-bold rounded-xl transition text-sm">
+            Cancel
+          </button>
+          <button onclick="scrollToSubmit()" class="w-full py-3 bg-brand hover:bg-brand-600 text-white font-bold rounded-xl transition text-sm shadow-md">
+            Submit Task Now
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Package Stripe Links Map (will be dynamically populated once links are created)
+    const stripePaymentLinks = {
+      'single-task': 'https://buy.stripe.com/eVq14n8xNcpr3GQdo98N208',
+      '10-task-bundle': 'https://buy.stripe.com/eVqeVdeWb7571yI3Nz8N209',
+      '25-task-bundle': 'https://buy.stripe.com/9B6fZh9BR89bcdmdo98N20a',
+      'monthly-retainer': 'https://buy.stripe.com/28E5kDg0f7570uE1Fr8N20b'
+    };
+
+    function handlePurchase(packageKey) {
+      const link = stripePaymentLinks[packageKey];
+      if (link) {
+        // Redirect directly to the Stripe Payment Link
+        window.location.href = link;
+      } else {
+        // Show activation/placeholder modal
+        let title = 'Direct Checkout';
+        let desc = 'We are currently initializing our direct card payment links. You can submit your task *for free* via our submission form below right now, and pay securely once your task is successfully reviewed or completed!';
+        
+        if (packageKey === 'single-task') {
+          title = 'Single Task Checkout ($15)';
+        } else if (packageKey === '10-task-bundle') {
+          title = '10-Task Bundle ($40)';
+        } else if (packageKey === '25-task-bundle') {
+          title = '25-Task Bundle ($90)';
+        } else if (packageKey === 'monthly-retainer') {
+          title = 'Retainer Starter Signup ($200/mo)';
+        }
+
+        document.getElementById('modalTitle').innerText = title;
+        document.getElementById('modalText').innerText = desc;
+        document.getElementById('purchaseModal').classList.remove('hidden');
+      }
+    }
+
+    function closePurchaseModal() {
+      document.getElementById('purchaseModal').classList.add('hidden');
+    }
+
+    function scrollToSubmit() {
+      closePurchaseModal();
+      document.getElementById('submit').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function updateFileName(input) {
+      if (input.files && input.files[0]) {
+        document.getElementById('filePlaceholder').innerText = input.files[0].name;
+        document.getElementById('filePlaceholder').classList.add('text-brand-600');
+      } else {
+        document.getElementById('filePlaceholder').innerText = 'Click to select a file, or drag & drop';
+        document.getElementById('filePlaceholder').classList.remove('text-brand-600');
+      }
+    }
+
+    // Handle form submission
+    document.getElementById('taskForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      const submitBtn = document.getElementById('submitBtn');
+      const originalText = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i class="fa-solid fa-spinner animate-spin mr-2"></i> Submitting...';
+
+      const formData = new FormData(this);
+
+      try {
+        const response = await fetch('/api/submit-task', {
+          method: 'POST',
+          body: formData
+        });
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+          // Hide form, show success message
+          document.getElementById('taskForm').classList.add('hidden');
+          document.getElementById('successMsg').innerText = result.message;
+          document.getElementById('successState').classList.remove('hidden');
+        } else {
+          alert(result.message || 'There was an error submitting your task. Please try again.');
+        }
+      } catch (error) {
+        console.error('Error submitting form:', error);
+        alert('An unexpected network error occurred. Please try again.');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalText;
+      }
+    });
+
+    function resetForm() {
+      document.getElementById('taskForm').reset();
+      document.getElementById('filePlaceholder').innerText = 'Click to select a file, or drag & drop';
+      document.getElementById('filePlaceholder').classList.remove('text-brand-600');
+      document.getElementById('successState').classList.add('hidden');
+      document.getElementById('taskForm').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
